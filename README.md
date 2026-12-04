@@ -166,4 +166,6 @@ https://www.figma.com/design/5ZEwvP5v7AKk52lq7Ab8w5/Untitled
 
 ![mockup.perpus](https://github.com/fthanrrya/ASAS-perpustakaan-mini/blob/23bccc2ba6f0f4f329c0b3f6e3c677c47ccf3f5d/Screenshot%202026-12-04%20112358.png?raw=true) 
 
+![mockup.perpus](https://github.com/fthanrrya/ASAS-perpustakaan-mini/blob/e0a826ded8967b85cebd2a70a03da35e87d79155/Screenshot%202026-12-04%20112211.png?raw=true) 
+
 
