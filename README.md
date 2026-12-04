@@ -157,9 +157,13 @@ https://www.figma.com/design/5ZEwvP5v7AKk52lq7Ab8w5/Untitled
 5. Sistem memproses perintah.
 6. Data diperbarui jika diperlukan.
 7. Pengguna dapat kembali ke menu atau Logout.
+   
+![mockup.perpus](https://github.com/fthanrrya/ASAS-perpustakaan-mini/blob/f2a8a7105fc71768b999f76c918526b11509d6fa/Screenshot%202026-12-04%20111932.png?raw=true) 
 
-## 9. Kesimpulan
+![mockup.perpus](https://github.com/fthanrrya/ASAS-perpustakaan-mini/blob/f2a8a7105fc71768b999f76c918526b11509d6fa/Screenshot%202026-12-04%20111932.png?raw=true) 
 
-PUSTAKA PUSAKA merupakan aplikasi Perpustakaan Mini yang dirancang untuk mempermudah pengelolaan data buku, peminjaman, pengembalian, dan riwayat aktivitas.
+![mockup.perpus](https://github.com/fthanrrya/ASAS-perpustakaan-mini/blob/f2a8a7105fc71768b999f76c918526b11509d6fa/Screenshot%202026-12-04%20111932.png?raw=true) 
 
-Aplikasi ini menerapkan konsep dasar pemrograman seperti variabel, array, struct, percabangan, perulangan, dan function.
+![mockup.perpus](https://github.com/fthanrrya/ASAS-perpustakaan-mini/blob/f2a8a7105fc71768b999f76c918526b11509d6fa/Screenshot%202026-12-04%20111932.png?raw=true) 
+
+
