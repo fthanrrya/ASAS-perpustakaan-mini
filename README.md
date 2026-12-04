@@ -168,4 +168,46 @@ https://www.figma.com/design/5ZEwvP5v7AKk52lq7Ab8w5/Untitled
 
 ![mockup.perpus](https://github.com/fthanrrya/ASAS-perpustakaan-mini/blob/e0a826ded8967b85cebd2a70a03da35e87d79155/Screenshot%202026-12-04%20112211.png?raw=true) 
 
+## use case diagram
+![usecase](https://github.com/fthanrrya/ASAS-perpustakaan-mini/blob/cf521c02f76e882d5d2dab87823b5ccd06efd1c9/Usecase%20Diagram.drawio%20(1).png?raw=true) 
 
+## code java
+![code java](https://github.com/fthanrrya/ASAS-perpustakaan-mini/blob/cf521c02f76e882d5d2dab87823b5ccd06efd1c9/PustakaPusaka.java?raw=true) 
+
+## admin
+![code java](https://github.com/fthanrrya/ASAS-perpustakaan-mini/blob/cf521c02f76e882d5d2dab87823b5ccd06efd1c9/Screenshot%202026-12-04%20133244.png?raw=true) 
+
+![code java](https://github.com/fthanrrya/ASAS-perpustakaan-mini/blob/cf521c02f76e882d5d2dab87823b5ccd06efd1c9/Screenshot%202026-12-04%20133318.png?raw=true) 
+
+![code java](https://github.com/fthanrrya/ASAS-perpustakaan-mini/blob/cf521c02f76e882d5d2dab87823b5ccd06efd1c9/Screenshot%202026-12-04%20133405.png?raw=true) 
+
+![code java](https://github.com/fthanrrya/ASAS-perpustakaan-mini/blob/cf521c02f76e882d5d2dab87823b5ccd06efd1c9/Screenshot%202026-12-04%20133436.png?raw=true) 
+
+![code java](https://github.com/fthanrrya/ASAS-perpustakaan-mini/blob/cf521c02f76e882d5d2dab87823b5ccd06efd1c9/Screenshot%202026-12-04%20133737.png?raw=true) 
+
+![code java](https://github.com/fthanrrya/ASAS-perpustakaan-mini/blob/cf521c02f76e882d5d2dab87823b5ccd06efd1c9/Screenshot%202026-12-04%20134055.png?raw=true) 
+
+![code java](https://github.com/fthanrrya/ASAS-perpustakaan-mini/blob/cf521c02f76e882d5d2dab87823b5ccd06efd1c9/Screenshot%202026-12-04%20134146.png?raw=true) 
+
+![code java](https://github.com/fthanrrya/ASAS-perpustakaan-mini/blob/cf521c02f76e882d5d2dab87823b5ccd06efd1c9/Screenshot%202026-12-04%20134453.png?raw=true) 
+
+![code java](https://github.com/fthanrrya/ASAS-perpustakaan-mini/blob/cf521c02f76e882d5d2dab87823b5ccd06efd1c9/Screenshot%202026-12-04%20134504.png?raw=true) 
+
+![code java](https://github.com/fthanrrya/ASAS-perpustakaan-mini/blob/cf521c02f76e882d5d2dab87823b5ccd06efd1c9/Screenshot%202026-12-04%20134523.png?raw=true) 
+
+![code java](https://github.com/fthanrrya/ASAS-perpustakaan-mini/blob/cf521c02f76e882d5d2dab87823b5ccd06efd1c9/Screenshot%202026-12-04%20134549.png?raw=true) 
+
+## member
+![code java](https://github.com/fthanrrya/ASAS-perpustakaan-mini/blob/cf521c02f76e882d5d2dab87823b5ccd06efd1c9/Screenshot%202026-12-04%20134713.png?raw=true) 
+
+![code java](https://github.com/fthanrrya/ASAS-perpustakaan-mini/blob/cf521c02f76e882d5d2dab87823b5ccd06efd1c9/Screenshot%202026-12-04%20134834.png?raw=true) 
+
+![code java](https://github.com/fthanrrya/ASAS-perpustakaan-mini/blob/cf521c02f76e882d5d2dab87823b5ccd06efd1c9/Screenshot%202026-12-04%20134852.png?raw=true) 
+
+![code java](https://github.com/fthanrrya/ASAS-perpustakaan-mini/blob/cf521c02f76e882d5d2dab87823b5ccd06efd1c9/Screenshot%202026-12-04%20134928.png?raw=true) 
+
+![code java](https://github.com/fthanrrya/ASAS-perpustakaan-mini/blob/cf521c02f76e882d5d2dab87823b5ccd06efd1c9/Screenshot%202026-12-04%20135003.png?raw=true) 
+
+![code java](https://github.com/fthanrrya/ASAS-perpustakaan-mini/blob/cf521c02f76e882d5d2dab87823b5ccd06efd1c9/Screenshot%202026-12-04%20135034.png?raw=true) 
+
+![code java](https://github.com/fthanrrya/ASAS-perpustakaan-mini/blob/cf521c02f76e882d5d2dab87823b5ccd06efd1c9/Screenshot%202026-12-04%20135207.png?raw=true) 
