@@ -160,10 +160,10 @@ https://www.figma.com/design/5ZEwvP5v7AKk52lq7Ab8w5/Untitled
    
 ![mockup.perpus](https://github.com/fthanrrya/ASAS-perpustakaan-mini/blob/f2a8a7105fc71768b999f76c918526b11509d6fa/Screenshot%202026-12-04%20111932.png?raw=true) 
 
-![mockup.perpus](https://github.com/fthanrrya/ASAS-perpustakaan-mini/blob/f2a8a7105fc71768b999f76c918526b11509d6fa/Screenshot%202026-12-04%20111932.png?raw=true) 
+![mockup.perpus](https://github.com/fthanrrya/ASAS-perpustakaan-mini/blob/23bccc2ba6f0f4f329c0b3f6e3c677c47ccf3f5d/Screenshot%202026-12-04%20112043.png)?raw=true) 
 
-![mockup.perpus](https://github.com/fthanrrya/ASAS-perpustakaan-mini/blob/f2a8a7105fc71768b999f76c918526b11509d6fa/Screenshot%202026-12-04%20111932.png?raw=true) 
+![mockup.perpus](https://github.com/fthanrrya/ASAS-perpustakaan-mini/blob/23bccc2ba6f0f4f329c0b3f6e3c677c47ccf3f5d/Screenshot%202026-12-04%20112140.png?raw=true) 
 
-![mockup.perpus](https://github.com/fthanrrya/ASAS-perpustakaan-mini/blob/f2a8a7105fc71768b999f76c918526b11509d6fa/Screenshot%202026-12-04%20111932.png?raw=true) 
+![mockup.perpus](https://github.com/fthanrrya/ASAS-perpustakaan-mini/blob/23bccc2ba6f0f4f329c0b3f6e3c677c47ccf3f5d/Screenshot%202026-12-04%20112358.png?raw=true) 
 
 
